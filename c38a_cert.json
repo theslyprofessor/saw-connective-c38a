@@ -1,0 +1,14 @@
+{
+  "problem": "C_38a",
+  "description": "Selective directed-power length transport for square-lattice SAW connective constant C_38 > 2^64/7005160740000000000 > 10533231/4000000 = 2.63330775",
+  "base_file": "base.json.gz",
+  "base_sha256": "e54988dfa68c5e0d9740a073af1a326ba2e6f27118e79d7eb9ea48491c934590",
+  "fresh_file": "fresh.json.gz",
+  "fresh_sha256": "83bd6a7f68f11b7650c2864d74c1b25487da48c436eda5cefe661a2c580e6ec3",
+  "q_new": 7005160740000000000,
+  "claimed_lb": [10533231, 4000000],
+  "f": 64618609985032482,
+  "r_num": 943,
+  "r_den": 1000,
+  "k_stage": 400
+}
